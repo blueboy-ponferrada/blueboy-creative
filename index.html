@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blueboy Creative — Marketing y Web con IA para PYMES</title>
+  <meta name="description" content="Blueboy Creative ayuda a pymes y negocios locales a sacar partido a su web y redes sociales con IA, contenido y estrategia clara." />
+  <link rel="icon" type="image/png" href="Logo_Blue_Sheet.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2B86FF',
+            primaryDark: '#1E5ED8',
+            ink: '#0F172A',
+            inksoft: '#1F2937',
+            paper: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'Apple Color Emoji','Segoe UI Emoji']
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(15,23,42,0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Inter (corporate look) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* Imagenes visibles completas */
+    .object-cover { object-fit: contain; width: 100%; height: 100%; }
+    /* Gradientes de marca */
+    .brand-gradient { background: linear-gradient(135deg,#2B86FF 0%,#6AA3FF 45%,#A6C4FF 100%); }
+    .brand-gradient-dark { background: linear-gradient(135deg,#1E5ED8 0%,#2B86FF 50%,#6AA3FF 100%); }
+  </style>
+  <script>
+    // Tema persistente
+    (function(){
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+    function toggleTheme(){
+      const r = document.documentElement;
+      const dark = r.classList.toggle('dark');
+      localStorage.setItem('theme', dark ? 'dark' : 'light');
+    }
+  </script>
+<style>.object-contain{object-fit:contain;width:100%;height:100%}</style></head>
+<body class="bg-paper text-ink dark:bg-[#0B1020] dark:text-white/90">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/70 dark:bg-[#0B1020]/70 border-b border-black/5 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+       <img src="Logo_Blue_Sheet.png" alt="Blueboy Creative" class="h-9 w-9 rounded-md shadow-sm">
+        <span class="font-extrabold tracking-tight text-xl">Blueboy Creative</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#servicios" class="hover:text-primary">Servicios</a>
+        <a href="#metodologia" class="hover:text-primary">Metodología</a>
+        <a href="#marketing-local" class="hover:text-primary">Marketing Local</a>
+        <a href="#contacto" class="hover:text-primary">Contacto</a>
+      </nav>
+<button id="mobileMenuBtn" aria-label="Abrir menú" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-black/10 dark:border-white/10">
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+  </svg>
+</button>
+      <div class="flex items-center gap-3">
+        <button onclick="toggleTheme()" class="inline-flex items-center gap-2 px-3 py-2 rounded-lg border border-black/10 dark:border-white/10 hover:border-primary hover:text-primary transition text-sm">
+          <svg class="h-4 w-4 dark:hidden" viewBox="0 0 24 24" fill="currentColor"><path d="M6.76 4.84l-1.8-1.79-1.42 1.41 1.79 1.8 1.43-1.42zm10.48 0l1.8-1.79 1.42 1.41-1.79 1.8-1.43-1.42zM12 4V1h-1v3h1zm7 8h3v-1h-3v1zM12 23v-3h-1v3h1zM1 12H4v-1H1v1zm3.54 7.46l1.42 1.42 1.8-1.79-1.42-1.42-1.8 1.79zM18.46 19.46l-1.42 1.42-1.8-1.79 1.42-1.42 1.8 1.79zM12 7a5 5 0 100 10A5 5 0 0012 7z"/></svg>
+          <svg class="h-4 w-4 hidden dark:block" viewBox="0 0 24 24" fill="currentColor"><path d="M21.64 13a9 9 0 11-10.63-10.6 7 7 0 1010.63 10.6z"/></svg>
+          <span class="text-xs">Tema</span>
+        </button>
+        <a href="#contacto" class="hidden sm:inline-flex px-3 py-2 rounded-lg bg-primary hover:bg-primaryDark text-white text-sm shadow-soft">Pide propuesta</a>
+      </div>
+    
+</div>
+<div id="mobileMenu" class="md:hidden hidden border-b border-black/5 dark:border-white/10 bg-white dark:bg-[#0B1020]">
+  <div class="px-4 py-3 flex flex-col gap-2 text-sm">
+    <a href="#servicios" class="py-1">Servicios</a>
+    <a href="#metodologia" class="py-1">Metodología</a>
+    <a href="#marketing-local" class="py-1">Marketing Local</a>
+    <a href="#contacto" class="py-1">Contacto</a>
+  </div>
+</div>
+</header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative overflow-hidden">
+    <div class="absolute inset-0 brand-gradient dark:brand-gradient-dark opacity-30"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <span class="inline-flex items-center gap-2 text-xs font-semibold px-3 py-1 rounded-full bg-primary/10 text-primary ring-1 ring-primary/20">
+            Marketing local · IA aplicada
+          </span>
+          <h1 class="mt-5 text-3xl sm:text-5xl font-extrabold leading-tight">
+            Haz que tu web y tus redes <span class="text-primary">trabajen por tu negocio</span>
+          </h1>
+          <p class="mt-4 text-base sm:text-lg text-inksoft/80 dark:text-white/70 max-w-xl">
+            Blueboy Creative impulsa pymes y negocios locales con una mezcla clara: estrategia, contenidos potentes y pequeñas automatizaciones con IA que ahorran tiempo y generan clientes.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#contacto" class="px-5 py-3 rounded-xl bg-primary hover:bg-primaryDark text-white shadow-soft">Quiero resultados</a>
+            <a href="#servicios" class="px-5 py-3 rounded-xl border border-black/10 dark:border-white/10 hover:border-primary hover:text-primary">Ver servicios</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="brand-gradient-dark dark:brand-gradient rounded-3xl p-2 shadow-soft">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755074951/ideas-de-marketing-comparten-el-concepto-de-planificacion-de-la-investigacion_v6yetg.jpg" alt="Ilustración marketing" class="rounded-2xl w-full h-[360px] object-cover bg-white dark:bg-[#111728]" />
+          </div>
+          <p class="sr-only">Hero visual de marketing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Servicios de Marketing y Web para PYMES</h2>
+        <p class="mt-3 text-inksoft/80 dark:text-white/70">
+          Diseñamos soluciones sencillas y efectivas para negocios con presupuesto ajustado. Todo lo que necesitas para ganar visibilidad y convertir visitas en clientes.
+        </p>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Social Media -->
+        <article class="rounded-2xl border border-black/10 dark:border-white/10 p-4 bg-white dark:bg-[#0E1528] hover:shadow-soft transition">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-white dark:bg-[#0B1020] mb-4">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755074942/personas-dispositiv_hc3w7t.jpg" alt="Gestión de redes sociales" class="object-cover" />
+          </div>
+          <h3 class="font-bold text-lg">Gestión de Redes + Contenidos</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Calendario editorial, copies que conectan y creatividades listas para Reels, Stories y carruseles. Medimos lo que importa y optimizamos.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-inksoft/70 dark:text-white/60">
+            <li>2–4 publicaciones/semana</li>
+            <li>Plantillas visuales reutilizables</li>
+            <li>Atención e interacción básica</li>
+          </ul>
+        </article>
+
+        <!-- Web + SEO local -->
+        <article class="rounded-2xl border border-black/10 dark:border-white/10 p-4 bg-white dark:bg-[#0E1528] hover:shadow-soft transition">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-white dark:bg-[#0B1020] mb-4">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755074947/etiqueta-con-comunidad-de-personas-y-mensaje-social_ql1axh.jpg" alt="Web y SEO local" class="object-cover" />
+          </div>
+          <h3 class="font-bold text-lg">Web clara + SEO de proximidad</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Páginas rápidas, bien organizadas y pensadas para que te encuentren en tu zona. Textos orientados a búsqueda local.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-inksoft/70 dark:text-white/60">
+            <li>Estructura y copy basados en intención</li>
+            <li>Optimización Google Business Profile</li>
+            <li>Métricas esenciales sin complicaciones</li>
+          </ul>
+        </article>
+
+        <!-- Reservas y pagos -->
+        <article class="rounded-2xl border border-black/10 dark:border-white/10 p-4 bg-white dark:bg-[#0E1528] hover:shadow-soft transition">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-white dark:bg-[#0B1020] mb-4">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755411561/reserva-de-citas-con-telefono-inteligente_cjjfwn.jpg" alt="Reservas y pagos online" class="object-cover" />
+          </div>
+          <h3 class="font-bold text-lg">Reservas y Pagos Online</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Automatiza reservas de pistas, cursillos o mesas de restaurante. Reduce llamadas y errores; cobra con confirmación inmediata.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-inksoft/70 dark:text-white/60">
+            <li>Calendarios por recurso y turnos</li>
+            <li>Pagos con Stripe/TPV</li>
+            <li>Recordatorios por email/WhatsApp</li>
+          </ul>
+        </article>
+
+        <!-- Vídeo y storytelling -->
+        <article class="rounded-2xl border border-black/10 dark:border-white/10 p-4 bg-white dark:bg-[#0E1528] hover:shadow-soft transition">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-white dark:bg-[#0B1020] mb-4">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755074941/ilustracion-de-personas-con-dispositivos-tecnologicos_mgrhoq.jpg" alt="Vídeo y storytelling" class="object-cover" />
+          </div>
+          <h3 class="font-bold text-lg">Vídeo & Storytelling</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Historias que se recuerdan: demos de producto, entrevistas, resúmenes de eventos y piezas para redes que convierten.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-inksoft/70 dark:text-white/60">
+            <li>Guion breve y grabación ágil</li>
+            <li>Edición rápida para Reels/Shorts</li>
+            <li>Subtítulos y versiones multiformato</li>
+          </ul>
+        </article>
+
+        <!-- Formación y talleres -->
+        <article class="rounded-2xl border border-black/10 dark:border-white/10 p-4 bg-white dark:bg-[#0E1528] hover:shadow-soft transition">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-white dark:bg-[#0B1020] mb-4">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755074943/comunidad-online_tswxf5.jpg" alt="Formación y talleres" class="object-cover" />
+          </div>
+          <h3 class="font-bold text-lg">Formación y Talleres In-Company</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Capacitamos a tu equipo en redes, creación de contenido y uso básico de IA para ganar tiempo sin perder calidad.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-inksoft/70 dark:text-white/60">
+            <li>Talleres prácticos de 2–3 horas</li>
+            <li>Plantillas y checklists listos</li>
+            <li>Seguimiento y soporte puntual</li>
+          </ul>
+        </article>
+
+        <!-- Eventos y coberturas -->
+        <article class="rounded-2xl border border-black/10 dark:border-white/10 p-4 bg-white dark:bg-[#0E1528] hover:shadow-soft transition">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden bg-white dark:bg-[#0B1020] mb-4">
+            <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755074948/ilustracion-de-concepto-abstracto-de-marketing-de-diversidad-estrategia-de-marketing-inclusiva-enfoq_m28cs3.jpg" alt="Coberturas y eventos" class="object-cover" />
+          </div>
+          <h3 class="font-bold text-lg">Cobertura de Eventos</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">De la planificación a la difusión: piezas para previo, directo y post-evento. Experiencia en webinars y actos híbridos.</p>
+          <ul class="mt-3 text-sm list-disc list-inside text-inksoft/70 dark:text-white/60">
+            <li>Guion y escaleta</li>
+            <li>Kit visual para redes</li>
+            <li>Resumen y clipping</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metodología AI T.H.I.N.K. (explicada en claro) -->
+  <section id="metodologia" class="py-16 sm:py-24 bg-white/70 dark:bg-[#0E1528]/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Nuestra metodología AI T.H.I.N.K.</h2>
+        <p class="mt-3 text-inksoft/80 dark:text-white/70">
+          Un proceso simple para pasar de “tenemos que hacer algo” a “esto funciona y trae clientes”. No necesitas saber de IA: nosotros la usamos por detrás para ahorrar tiempo y decidir mejor.
+        </p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div class="p-5 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <h3 class="font-bold">T — Tune (Afinar)</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Recogemos contexto: objetivo, presupuesto y público local. Revisamos tu web y redes para detectar “ganancias rápidas”.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <h3 class="font-bold">H — Hypothesis (Hipótesis)</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Definimos perfiles de cliente y sus pains. Planteamos qué mensajes y formatos pueden funcionar mejor en tu zona.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <h3 class="font-bold">I — Ideate (Idear)</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Generamos ideas viables (no futuribles): contenidos, mini-campañas, mejoras web o automatizaciones.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <h3 class="font-bold">N — Narrow (Priorizar)</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Seleccionamos lo que da más retorno con menos esfuerzo. Hacemos pruebas rápidas (MVP) antes de invertir más.</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <h3 class="font-bold">K — Kickoff (Lanzar y medir)</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Lanzamos, medimos y mejoramos. Iteramos cada mes para sostener resultados con el menor coste posible.</p>
+        </div>
+      </div>
+      <div class="mt-8 text-sm text-inksoft/70 dark:text-white/60 max-w-4xl text-left">
+        <p><strong>¿Por qué funciona?</strong> Porque combina experiencia real en marketing con IA práctica: priorizamos acciones pequeñas que impactan (SEO local, fichas de Google, copies claros, plantillas reutilizables, reservas online) y evitamos tareas que no suman.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marketing Local (imagen reemplazada) -->
+  <section id="marketing-local" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+      <div class="order-2 lg:order-1">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Marketing Local que trae clientes</h2>
+        <p class="mt-3 text-inksoft/80 dark:text-white/70">Optimiza tu presencia en Google y redes para gente de tu zona: horarios, reseñas, fotos actuales, ofertas y contenidos que responden a lo que buscan.</p>
+        <ul class="mt-4 space-y-2 text-inksoft/80 dark:text-white/70">
+          <li>• Perfil de empresa en Google al día y con keywords locales.</li>
+          <li>• Páginas de servicio con llamadas a la acción claras.</li>
+          <li>• Reels y posts útiles (no “relleno”) que se pueden reutilizar.</li>
+        </ul>
+        <a href="#contacto" class="inline-flex mt-6 px-5 py-3 rounded-xl bg-primary hover:bg-primaryDark text-white shadow-soft">Quiero potenciar mi negocio</a>
+      </div>
+      <div class="order-1 lg:order-2">
+        <div class="rounded-3xl p-2 brand-gradient shadow-soft">
+          <!-- REEMPLAZADA con la PRIMERA de tu galería -->
+          <img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755512028/Imagen1_kiljiw.jpg" alt="Marketing local" class="rounded-2xl w-full h-[420px] object-cover bg-white" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Por qué Blueboy Creative (apoya con tu experiencia del PDF) -->
+  <section class="py-16 sm:py-24 bg-white/70 dark:bg-[#0E1528]/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-2xl sm:text-3xl font-extrabold">¿Por qué Blueboy Creative?</h2>
+        <p class="mt-3 text-inksoft/80 dark:text-white/70">Más de 20 años en marketing y comunicación, experiencia real en eventos y contenidos, y foco en proyectos locales. Unimos estrategia, ejecución y trato cercano.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-white dark:bg-[#0B1020]"><img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755414581/Wavy_Bus-06_Single-09_nadzux.jpg" alt="" class="object-cover w-full h-full"></div>
+          <h3 class="font-bold">Ejecución 360º</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Desde la idea al resultado: web, contenidos, social media, vídeo y cobertura. Menos coordinación, más avance.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-white dark:bg-[#0B1020]"><img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755414822/IA_pr%C3%A1ctica_cgi33z.jpg" alt="" class="object-cover w-full h-full"></div>
+          <h3 class="font-bold">IA práctica</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Usamos IA para acelerar tareas y decidir mejor, sin perder el toque humano en el mensaje y la estética.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528]">
+          <div class="aspect-[4/3] rounded-xl overflow-hidden mb-4 bg-white dark:bg-[#0B1020]"><img src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755414943/Conocimiento_local_p9lp2y.jpg" alt="" class="object-cover w-full h-full"></div>
+          <h3 class="font-bold">Conocimiento local</h3>
+          <p class="mt-2 text-sm text-inksoft/80 dark:text-white/70">Vivimos el día a día de pymes reales. Sabemos priorizar acciones que impactan con presupuestos ajustados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl p-8 md:p-12 border border-black/10 dark:border-white/10 brand-gradient dark:brand-gradient-dark text-white">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <h3 class="text-2xl font-extrabold">¿Empezamos con algo pequeño que funcione?</h3>
+            <p class="mt-2 text-white/90">Te proponemos un plan de 30 días con 3 acciones de alto impacto. Si te convence, seguimos.</p>
+          </div>
+          <div class="text-right">
+            <a href="#contacto" class="inline-flex px-5 py-3 rounded-xl bg-black/20 hover:bg-black/30">Quiero mi plan de 30 días</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold">Cuéntanos tu proyecto</h2>
+        <p class="mt-3 text-inksoft/80 dark:text-white/70">Respondemos rápido. También puedes escribir a <a href="mailto:alvaro.rivera.alonso@gmail.com" class="text-primary underline">alvaro.rivera.alonso@gmail.com</a>.</p>
+        <div class="mt-6 rounded-2xl overflow-hidden border border-black/10 dark:border-white/10">
+          <img style="width:100%;height:100%;width:100%;height:100%;width:100%;height:100%" src="https://res.cloudinary.com/dtopwyuzb/image/upload/v1755512118/Imagen2_ymcnzo.jpg" alt="Ilustración contacto" class="w-full h-64 bg-white dark:bg-[#0B1020] object-contain object-contain object-contain" />
+        </div>
+      </div>
+
+      <form action="https://formspree.io/f/xovlrlkd" method="POST" class="space-y-4">
+        <input type="hidden" name="_subject" value="Nueva solicitud de contacto — Blueboy Creative" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_gotcha" class="hidden" aria-hidden="true" />
+        <div>
+          <label class="block text-sm font-medium mb-1">Nombre</label>
+          <input required name="nombre" type="text" class="w-full rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528] px-3 py-2" placeholder="Tu nombre" />
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium mb-1">Email</label>
+            <input required name="email" type="email" class="w-full rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528] px-3 py-2" placeholder="tucorreo@dominio.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-1">Teléfono</label>
+            <input name="telefono" type="tel" class="w-full rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528] px-3 py-2" placeholder="+34 ..." />
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Tipo de proyecto</label>
+          <select name="proyecto" class="w-full rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528] px-3 py-2">
+            <option>Redes sociales</option>
+            <option>Web + SEO local</option>
+            <option>Reservas y pagos online</option>
+            <option>Vídeo/Storytelling</option>
+            <option>Formación/Taller</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Cuéntanos más</label>
+          <textarea name="mensaje" rows="5" class="w-full rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-[#0E1528] px-3 py-2" placeholder="Objetivo, plazos, presupuesto aproximado..."></textarea>
+        </div>
+        <button class="px-5 py-3 rounded-xl bg-primary hover:bg-primaryDark text-white shadow-soft">Enviar</button>
+        <p class="text-sm text-inksoft/70 dark:text-white/60">Al enviar aceptas ser contactad@ para responder tu solicitud.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-black/5 dark:border-white/10 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm flex flex-col md:flex-row items-center justify-between gap-4">
+      <p>© <span id="y"></span> Blueboy Creative. Todos los derechos reservados.</p>
+      <div class="mt-3 space-x-4 text-sm"><a href="aviso-legal.html" class="hover:underline">Aviso Legal</a><a href="privacidad.html" class="hover:underline">Política de Privacidad</a><a href="cookies.html" class="hover:underline">Política de Cookies</a></div><nav class="flex flex-wrap gap-4">
+        <a href="#servicios" class="hover:text-primary">Servicios</a>
+        <a href="#metodologia" class="hover:text-primary">Metodología</a>
+        <a href="#contacto" class="hover:text-primary">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+<script>
+(function(){
+  try{
+    var btn=document.getElementById('mobileMenuBtn');
+    var menu=document.getElementById('mobileMenu');
+    if(btn&&menu){
+      btn.addEventListener('click',function(){ menu.classList.toggle('hidden'); });
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <title>Aviso legal — Blueboy Creative</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {50:'#eff6ff',100:'#dae9ff',200:'#b7d3ff',300:'#8fbbff',400:'#5fa0ff',500:'#2B86FF',600:'#1f69d2',700:'#1a54a6',800:'#163f7a',900:'#122f59'}
+          }
+        }
+      }
+    }
+  </script>
+  <script>(function(){const s=localStorage.getItem('theme_v1');(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))&&document.documentElement.classList.add('dark')})()</script>
+
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased dark:bg-gray-950 dark:text-gray-100">
+  <header class="bg-white/80 backdrop-blur border-b border-white/40 dark:bg-gray-900/70 dark:border-gray-800">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-extrabold text-brand-700 dark:text-brand-300">Blueboy Creative</a>
+      <button id="themeToggle" class="px-3 py-2 rounded-lg ring-1 ring-gray-300 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:ring-gray-700 dark:hover:bg-gray-800" aria-label="Cambiar tema">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-10">
+    <h1 class="text-3xl md:text-4xl font-extrabold mb-6">Aviso legal</h1>
+    <div class="prose prose-blue max-w-none dark:prose-invert">
+      
+<p>Esta web pertenece a <strong>Blueboy Creative</strong>, una marca dedicada a servicios de marketing y comunicación digital para pymes y negocios locales.</p>
+<h2>Datos de contacto</h2>
+<ul>
+  <li><strong>Email:</strong> <a href="mailto:alvaro.rivera.alonso@gmail.com">alvaro.rivera.alonso@gmail.com</a></li>
+  <li><strong>Ubicación:</strong> Operamos de forma remota (España)</li>
+</ul>
+<h2>Uso del sitio</h2>
+<p>El contenido de esta web es informativo. Intentamos que toda la información sea precisa y actualizada, pero puede contener errores o cambios sin aviso previo.</p>
+<h2>Propiedad intelectual</h2>
+<p>Los textos, diseños y elementos gráficos de esta web están protegidos. No se permite su reproducción sin autorización.</p>
+<h2>Enlaces externos</h2>
+<p>Algunos enlaces pueden llevar a sitios de terceros. No podemos hacernos responsables de sus contenidos o políticas.</p>
+<h2>Responsabilidad</h2>
+<p>No nos hacemos responsables de daños derivados del uso de esta web. El uso es bajo tu propia responsabilidad.</p>
+
+      <hr class="my-8 border-gray-200 dark:border-gray-800" />
+      <p class="text-sm text-gray-600 dark:text-gray-300"><strong>Última actualización:</strong> <span id="lastUpdated"></span></p>
+    </div>
+    <div class="mt-8">
+      <a href="index.html" class="inline-flex items-center px-4 py-2 rounded-lg bg-brand-600 text-white hover:bg-brand-700">← Volver a la página principal</a>
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-5xl mx-auto px-6 py-6">
+      <p>© 2025 Blueboy Creative — Marketing accesible para pymes.</p>
+    </div>
+  </footer>
+
+  <script>
+    const root=document.documentElement, THEME_KEY='theme_v1';
+    const setTheme=(m)=>{ m==='dark'?root.classList.add('dark'):root.classList.remove('dark'); localStorage.setItem(THEME_KEY,m);
+      const i=document.getElementById('themeIcon'); if(i) i.textContent=m==='dark'?'☀️':'🌙'; };
+    function toggleTheme(){ setTheme(root.classList.contains('dark')?'light':'dark'); }
+    document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+    setTheme(root.classList.contains('dark')?'dark':'light');
+
+    // Fecha auto dd/mm/yyyy
+    (function(){ const d=new Date(); const f=(n)=>('0'+n).slice(-2);
+      document.getElementById('lastUpdated').textContent = f(d.getDate())+'/'+f(d.getMonth()+1)+'/'+d.getFullYear();
+    })();
+  </script>
+</body>
+</html>

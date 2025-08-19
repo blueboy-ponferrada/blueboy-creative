@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <title>Política de privacidad — Blueboy Creative</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {50:'#eff6ff',100:'#dae9ff',200:'#b7d3ff',300:'#8fbbff',400:'#5fa0ff',500:'#2B86FF',600:'#1f69d2',700:'#1a54a6',800:'#163f7a',900:'#122f59'}
+          }
+        }
+      }
+    }
+  </script>
+  <script>(function(){const s=localStorage.getItem('theme_v1');(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))&&document.documentElement.classList.add('dark')})()</script>
+
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased dark:bg-gray-950 dark:text-gray-100">
+  <header class="bg-white/80 backdrop-blur border-b border-white/40 dark:bg-gray-900/70 dark:border-gray-800">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-extrabold text-brand-700 dark:text-brand-300">Blueboy Creative</a>
+      <button id="themeToggle" class="px-3 py-2 rounded-lg ring-1 ring-gray-300 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:ring-gray-700 dark:hover:bg-gray-800" aria-label="Cambiar tema">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-10">
+    <h1 class="text-3xl md:text-4xl font-extrabold mb-6">Política de privacidad</h1>
+    <div class="prose prose-blue max-w-none dark:prose-invert">
+      
+<p>En <strong>Blueboy Creative</strong> tratamos tus datos de forma responsable y transparente. Solo pedimos la información necesaria para responder a tus consultas y ofrecerte nuestros servicios de marketing digital.</p>
+<h2>Responsable del tratamiento</h2>
+<ul>
+  <li><strong>Nombre comercial:</strong> Blueboy Creative</li>
+  <li><strong>Actividad:</strong> Servicios de marketing y comunicación digital</li>
+  <li><strong>Contacto:</strong> <a href="mailto:alvaro.rivera.alonso@gmail.com">alvaro.rivera.alonso@gmail.com</a></li>
+</ul>
+<h2>Qué datos recogemos</h2>
+<p>Principalmente: nombre, email y el mensaje que nos envías desde el formulario. También podemos recibir datos técnicos básicos (como IP o navegador) a través de herramientas de analítica si las activamos en el futuro.</p>
+<h2>Para qué usamos los datos</h2>
+<ul>
+  <li>Responder a tus mensajes y solicitudes.</li>
+  <li>Preparar propuestas y mantener la relación comercial.</li>
+  <li>Mejorar la web y nuestros servicios (de forma agregada y anónima).</li>
+</ul>
+<h2>Base legal</h2>
+<p>Tu consentimiento (al enviarnos el formulario) y, si contratas, la ejecución de un contrato.</p>
+<h2>Con quién compartimos datos</h2>
+<p>No vendemos tus datos. Solo los compartimos con proveedores estrictamente necesarios (por ejemplo, el servicio de formularios <em>Formspree</em>) siguiendo sus condiciones y con las debidas garantías.</p>
+<h2>Cuánto tiempo conservamos tus datos</h2>
+<p>Durante el tiempo necesario para responder y, si procede, mientras dure la relación comercial. Pasado ese tiempo, los eliminamos o anonimamos.</p>
+<h2>Tus derechos</h2>
+<p>Puedes solicitar acceso, rectificación, eliminación, limitación u oposición escribiendo a <a href="mailto:alvaro.rivera.alonso@gmail.com">alvaro.rivera.alonso@gmail.com</a>. También puedes retirar tu consentimiento en cualquier momento.</p>
+<h2>Más información</h2>
+<p>Si tienes dudas, escríbenos y te ayudaremos encantados.</p>
+
+      <hr class="my-8 border-gray-200 dark:border-gray-800" />
+      <p class="text-sm text-gray-600 dark:text-gray-300"><strong>Última actualización:</strong> <span id="lastUpdated"></span></p>
+    </div>
+    <div class="mt-8">
+      <a href="index.html" class="inline-flex items-center px-4 py-2 rounded-lg bg-brand-600 text-white hover:bg-brand-700">← Volver a la página principal</a>
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-5xl mx-auto px-6 py-6">
+      <p>© 2025 Blueboy Creative — Marketing accesible para pymes.</p>
+    </div>
+  </footer>
+
+  <script>
+    const root=document.documentElement, THEME_KEY='theme_v1';
+    const setTheme=(m)=>{ m==='dark'?root.classList.add('dark'):root.classList.remove('dark'); localStorage.setItem(THEME_KEY,m);
+      const i=document.getElementById('themeIcon'); if(i) i.textContent=m==='dark'?'☀️':'🌙'; };
+    function toggleTheme(){ setTheme(root.classList.contains('dark')?'light':'dark'); }
+    document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+    setTheme(root.classList.contains('dark')?'dark':'light');
+
+    // Fecha auto dd/mm/yyyy
+    (function(){ const d=new Date(); const f=(n)=>('0'+n).slice(-2);
+      document.getElementById('lastUpdated').textContent = f(d.getDate())+'/'+f(d.getMonth()+1)+'/'+d.getFullYear();
+    })();
+  </script>
+</body>
+</html>

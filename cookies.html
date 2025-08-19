@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <title>Política de cookies — Blueboy Creative</title>
+  
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {50:'#eff6ff',100:'#dae9ff',200:'#b7d3ff',300:'#8fbbff',400:'#5fa0ff',500:'#2B86FF',600:'#1f69d2',700:'#1a54a6',800:'#163f7a',900:'#122f59'}
+          }
+        }
+      }
+    }
+  </script>
+  <script>(function(){const s=localStorage.getItem('theme_v1');(s==='dark'||(!s&&matchMedia('(prefers-color-scheme: dark)').matches))&&document.documentElement.classList.add('dark')})()</script>
+
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased dark:bg-gray-950 dark:text-gray-100">
+  <header class="bg-white/80 backdrop-blur border-b border-white/40 dark:bg-gray-900/70 dark:border-gray-800">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-extrabold text-brand-700 dark:text-brand-300">Blueboy Creative</a>
+      <button id="themeToggle" class="px-3 py-2 rounded-lg ring-1 ring-gray-300 text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:ring-gray-700 dark:hover:bg-gray-800" aria-label="Cambiar tema">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-10">
+    <h1 class="text-3xl md:text-4xl font-extrabold mb-6">Política de cookies</h1>
+    <div class="prose prose-blue max-w-none dark:prose-invert">
+      
+<p>En <strong>Blueboy Creative</strong> utilizamos cookies de forma moderada. Ahora mismo la web funciona sin cookies de terceros para analítica o marketing; si en el futuro activamos herramientas como Google Analytics o Matomo, te lo indicaremos claramente.</p>
+<h2>Qué es una cookie</h2>
+<p>Es un pequeño archivo que se guarda en tu navegador para recordar ciertas preferencias o medir el uso de la web.</p>
+<h2>Tipos de cookies que podríamos usar</h2>
+<ul>
+  <li><strong>Técnicas:</strong> necesarias para que la web funcione (por ejemplo, recordar el tema claro/oscuro).</li>
+  <li><strong>Analítica (opcional):</strong> para mejorar la web a partir de datos agregados. Solo se activarán con tu consentimiento.</li>
+</ul>
+<h2>Cambiar o revocar el consentimiento</h2>
+<p>Cuando incorporemos un banner de cookies, podrás aceptar o rechazar fácilmente. También puedes borrar las cookies en la configuración de tu navegador.</p>
+<h2>Contacto</h2>
+<p>Si tienes dudas, escríbenos a <a href="mailto:alvaro.rivera.alonso@gmail.com">alvaro.rivera.alonso@gmail.com</a>.</p>
+
+      <hr class="my-8 border-gray-200 dark:border-gray-800" />
+      <p class="text-sm text-gray-600 dark:text-gray-300"><strong>Última actualización:</strong> <span id="lastUpdated"></span></p>
+    </div>
+    <div class="mt-8">
+      <a href="index.html" class="inline-flex items-center px-4 py-2 rounded-lg bg-brand-600 text-white hover:bg-brand-700">← Volver a la página principal</a>
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-300">
+    <div class="max-w-5xl mx-auto px-6 py-6">
+      <p>© 2025 Blueboy Creative — Marketing accesible para pymes.</p>
+    </div>
+  </footer>
+
+  <script>
+    const root=document.documentElement, THEME_KEY='theme_v1';
+    const setTheme=(m)=>{ m==='dark'?root.classList.add('dark'):root.classList.remove('dark'); localStorage.setItem(THEME_KEY,m);
+      const i=document.getElementById('themeIcon'); if(i) i.textContent=m==='dark'?'☀️':'🌙'; };
+    function toggleTheme(){ setTheme(root.classList.contains('dark')?'light':'dark'); }
+    document.getElementById('themeToggle')?.addEventListener('click', toggleTheme);
+    setTheme(root.classList.contains('dark')?'dark':'light');
+
+    // Fecha auto dd/mm/yyyy
+    (function(){ const d=new Date(); const f=(n)=>('0'+n).slice(-2);
+      document.getElementById('lastUpdated').textContent = f(d.getDate())+'/'+f(d.getMonth()+1)+'/'+d.getFullYear();
+    })();
+  </script>
+</body>
+</html>
